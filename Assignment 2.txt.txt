@@ -1,0 +1,41 @@
+Assignment 2.txt
+ 
+1.understand the different between block-level and inline elements ?
+
+ANS : * HTML elements are mainly divided into Block-level elements and Inline elements.
+      * The difference is hoe they behave on a webpage.
+      1.Block-level: A Block-level elements always on a new line and takes the fully width of the page.
+                     * starts on a new line
+                     * takes 100% width of the parent container
+                     * can contain other block and inline element 
+        common block-level elements : <div>, <P>, <h1>to<h6>, <section>
+      2.Inline element: An inline element does not start on a new line.it only takes as much width as needed.
+                      * Does not on a new line
+                      * takes only required width
+                      * usually used for formatting text
+                      * cannot contain block element
+        common inline element : <span>, <a>, <strong>, <em>.
+
+2.Learn and practice basic tags: heading<h1>-<h6>, paragraph<p>, division<d>,and inline<span> ?
+ 
+ANS : 1.Heading Tags <h1>-<h6>:
+      * Heading Tags are used for titles and subtitles.
+      * There are 6 levels <h1>-<h6>
+        <h1> = Largest heading
+        <h6> = Smallest heading
+     
+       2.Paragraph Tag <p>:
+      * The<p> tag is used to write text in paragraph form.
+      * Each paragraph appears on a new line.
+  
+       3.Division Tag <div>:
+      * <div> is a container element used to group content together.
+      * create layout section.
+      * Apply styles.
+      * group the heading and paragraph.
+
+       4.Inline tag <span>:
+      * <span> is used to style or modify small parts of text inside the line.
+      * <span> does not start a new line.
+  
+    

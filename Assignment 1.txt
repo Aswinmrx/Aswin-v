@@ -1,0 +1,49 @@
+1.Learn what HTML is, its history, and why it is used ?
+   
+Ans :* HTML is a (Hyper Text Markup Language) is the standard language used to create web page on the internet.   
+     * HTML uses tags to structure content.
+     Example :<h1> = Heading 
+              <p>  = Paragraph
+              <body> = Visible content
+              <html> = Root of webpage
+Ans : <!DOCTYPE> - Document Type Declaration
+      * must be the first line in an html file
+      * helps the browser display the page correctly
+      <html> - Root element of webpage 
+     * It tells how to display text,image,links,videos,and other content on webpage
+ History of HTML : HTML was created by tim berners lee in 1991 , html became the foundation of the world wide web
+                   1991 - first version of html
+                   1995 - HTML 2.0 
+                   1997 - HTML 4.0
+                   2014 - HTML5 (modern web standard)
+Why it is used : HTML is used to built and structure website.
+                    main uses : create web page, structure content, add links, display media , works with CSS and JavaScript.
+                    HTML is the skeleton of a website.
+
+
+2.Understand <!DOCTYPE>, <html>, <head>, <body> ?
+
+     * it contain all html content 
+      * everything in the webpage must be inside this tag
+      * it usually includes <head>and<body>.
+      <head> - Information about the webpage (not visible on the page)
+      *it contains <title>, <meta>, <link>, <script>
+      <body> - The visible content of the webpage 
+      * inside the <body> you can add heading, text, images, links, videos, buttons.
+
+3.Explore the root element<html>.learn how it wraps the entire document ?
+
+Ans :*The <html>tag is called the root element of an html
+     *it wraps the entire webpage, that means all html content must be placed inside it.
+how<html> wraps the entire document :* The <html> elements starts the webpage and end the webpage.
+                                     * <html> is the main character of the page, inside it there are two main sections ( <head>,<body> )
+                                     * the browser reads everything inside <html> and display the page. 
+
+4.Learn about container elements like <div>, <section>. practice grouping content ?
+
+Ans :container elements are used to group content together in a webpage, they helps to organise the layout and make it easier to style with css or control with javascript.
+     
+    <div> Element :* the <div> (division)tag is a generic container used to group element together.
+                   * it dose not have a specific meaning, but it helps organise content.
+    <section> Element :* the <section> tag is used to define a thematic section of webpage.
+                       * it is more meaningful (semantic) than <div>.
